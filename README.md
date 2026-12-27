@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grade Analyzer
 
 `grade_analyzer` is a small Python package for calculating percentages,
@@ -76,3 +77,7 @@ print(scholar.is_eligible())  # True
 ```bash
 python -m pytest -q
 ```
+=======
+# Package_Assignment
+A small and simple class assignment "Create and package and upload it to your github profile".
+>>>>>>> a47c1a02bcbb78f68a2670d913b8a6847beb66ee
